@@ -14,7 +14,7 @@ install.packages("path/to/pkgName_version.tar.gz", repos=Null)
 
 Type: Package
 Package: gmmcs599
-Author: Trevor Silverstein
+Author: Jared Silverstein
 
 Description: This is an R package that fits a Gaussian Mixture Model to a set of data.
 Title: gmmcs599
