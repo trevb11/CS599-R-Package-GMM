@@ -18,8 +18,8 @@ Author: Jared Silverstein
 
 Description: This is an R package that fits a Gaussian Mixture Model to a set of data.
 Title: gmmcs599
-Maintainter: Trevor Silverstein
-Authors@R: Trevor Silverstein
+Maintainter: Jared Silverstein
+Authors@R: Jared Silverstein
 Imports: data.table
 
 ```{r}
